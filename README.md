@@ -19,7 +19,7 @@
 
 ## 🧬 about
 
-- 🎓 **Studying:** B.S. Computer Engineering at UT Arlington ('29), minor in Business Administration
+- 🎓 **Studying:** B.S. Computer Engineering at UT Arlington ('29), minor in Business Administration and Mathematics
 - 📍 **Based in:** Dallas–Fort Worth, Texas
 - 🚁 **Now:** sole programmer on a competition drone research project
 - 🎯 **Focus:** AI · robotics · embedded systems · semiconductors
