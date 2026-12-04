@@ -13,7 +13,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/HackUTA_2026-Best_Use_of_MongoDB-3B82F6?style=for-the-badge&labelColor=0A192F" alt="HackUTA 2026: Best Use of MongoDB" />
-  <img src="https://img.shields.io/badge/Drone_Research-Sole_Programmer-3B82F6?style=for-the-badge&labelColor=0A192F" alt="Drone research: sole programmer" />
   <img src="https://img.shields.io/badge/UT_Arlington-Computer_Engineering_%C2%B7_2029-3B82F6?style=for-the-badge&labelColor=0A192F" alt="UT Arlington: Computer Engineering, 2029" />
 </p>
 
